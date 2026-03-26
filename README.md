@@ -1,16 +1,49 @@
-# React + Vite
+# Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A beautiful, animated weather app built with React + Vite. Features dynamic backgrounds, glassmorphism UI, and real-time weather data.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Dynamic animated backgrounds based on weather conditions (rain, snow, thunderstorm, clear, mist, etc.)
+- Glassmorphism design with blur effects
+- Custom animated SVG weather icons
+- City autocomplete search with keyboard navigation
+- GPS-based location detection
+- 5-day weather forecast
+- Responsive design for all screen sizes
 
-## React Compiler
+## Setup
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+# Install dependencies
+npm install
 
-## Expanding the ESLint configuration
+# Add your API key
+cp .env.example .env
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Edit `.env` and add your [OpenWeatherMap API key](https://openweathermap.org/api):
+
+```
+VITE_OPENWEATHER_API_KEY=your_key_here
+```
+
+```bash
+# Start dev server
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+npm run preview
+```
+
+## Tech Stack
+
+- React 19
+- Vite
+- OpenWeatherMap API
+- CSS Animations
+- Glassmorphism UI
